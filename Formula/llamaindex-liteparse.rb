@@ -11,6 +11,11 @@ class LlamaindexLiteparse < Formula
     url :stable
   end
 
+  deprecate! date: "2026-05-19",
+             because: "is frozen at version 1.5.1 in this tap. " \
+                      "For LiteParse 2 or later, uninstall this formula and run " \
+                      "`npm install -g @llamaindex/liteparse`"
+
   depends_on "node"
 
   def install
